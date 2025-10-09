@@ -3,7 +3,7 @@
 ## Overview
 
 Georock is a collection of geospatial generative AI demonstrations that showcase the integration of Amazon Bedrock  with Amazon Location Service to solve real-world geospatial challenges. The application provides interactive demos across multiple domains including urban planning, fire response, drought research, natural resource management, and law enforcement.
-## Table of Contents 
+## Table of Contents
 
 1. [Overview](#overview)
 2. [Features](#features)
