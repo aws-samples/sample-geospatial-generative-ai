@@ -1,0 +1,28 @@
+version: 1
+env:
+  variables:
+    key: value
+frontend:
+  # buildpath: frontend/
+  phases:
+    preBuild:
+      commands:
+        - nvm install 24.2.0
+        - nvm use 24.2.0
+        - node -v
+        - ls
+        - env
+        # - retrieve secret value for .env value and paste into .env.production
+        - aws secretsmanager get-secret-value --secret-id $ENV_SECRET_ID --query SecretString --output text > amplify_outputs.json
+        # - cp .env .env.production
+        - cat amplify_outputs.json
+        # - npm ci
+        - yarn
+        # - npx @aws-amplify/cli codegen
+    build:
+      commands:
+        - yarn build
+  artifacts:
+    baseDirectory: ./dist
+    files:
+      - '**/*'

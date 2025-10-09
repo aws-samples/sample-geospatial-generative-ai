@@ -1,0 +1,60 @@
+{
+  "name": "georock",
+  "private": true,
+  "version": "0.0.0",
+  "engines": {
+    "node": "22.0.0"
+  },
+  "resolutions": {
+    "execa": "8.0.1",
+    "maplibre-gl": "^2.3.9",
+    "@aws-sdk/client-sso-oidc": "3.614.0",
+    "brace-expansion": "^2.0.2",
+    "form-data": "^4.0.4"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "deploy": "source deploy.sh"
+  },
+  "dependencies": {
+    "@aws-amplify/ui-react": "^6.1.12",
+    "@cloudscape-design/components": "^3.0.652",
+    "@cloudscape-design/global-styles": "^1.0.27",
+    "aws-amplify": "^6.3.6",
+    "axios": "1.10.0",
+    "mapbox-gl": "^3.4.0",
+    "maplibre-gl": "^3.6.2",
+    "maplibre-gl-draw-circle": "^0.1.1",
+    "markdown-to-jsx": "^7.4.7",
+    "node-fetch": "^3.3.2",
+    "npm": "^10.8.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.23.1"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.0.3",
+    "@aws-amplify/backend-cli": "^1.0.4",
+    "@aws-lambda-powertools/logger": "^2.1.1",
+    "@aws-sdk/client-bedrock-runtime": "^3.592.0",
+    "@types/aws-lambda": "^8.10.138",
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@typescript-eslint/eslint-plugin": "^7.2.0",
+    "@typescript-eslint/parser": "^7.2.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "aws-cdk": "^2.145.0",
+    "aws-cdk-lib": "^2.145.0",
+    "constructs": "^10.3.0",
+    "esbuild": "^0.25.5",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.6",
+    "tsx": "^4.15.2",
+    "typescript": "^5.4.5",
+    "vite": "^6.1.7"
+  }
+}

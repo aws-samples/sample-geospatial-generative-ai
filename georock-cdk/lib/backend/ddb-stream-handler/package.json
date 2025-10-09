@@ -1,0 +1,18 @@
+{
+  "name": "ddb-stream-handler",
+  "version": "1.0.0",
+  "description": "A sample package.json file",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Brian Smitches <smitheit@amazon.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@aws-lambda-powertools/logger": "^2.9.0",
+    "@types/aws-lambda": "^8.10.145"
+  },
+  "dependencies": {
+    "@aws-sdk/protocol-http": "^3.370.0",
+    "@aws-sdk/signature-v4": "^3.370.0"
+  }
+}
