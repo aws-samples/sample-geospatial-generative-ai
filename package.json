@@ -24,7 +24,7 @@
     "@cloudscape-design/components": "^3.0.652",
     "@cloudscape-design/global-styles": "^1.0.27",
     "aws-amplify": "^6.3.6",
-    "axios": "1.10.0",
+    "axios": "1.13.5",
     "mapbox-gl": "^3.4.0",
     "maplibre-gl": "^3.6.2",
     "maplibre-gl-draw-circle": "^0.1.1",
